@@ -10,7 +10,8 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "test": "vitest",
-    "e2e": "node --import tsx node_modules/@cucumber/cucumber/bin/cucumber.js"
+    "e2e": "node --import tsx node_modules/@cucumber/cucumber/bin/cucumber.js",
+    "e2e:headed": "node --import tsx e2e/headed.mjs"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",

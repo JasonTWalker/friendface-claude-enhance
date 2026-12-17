@@ -9,7 +9,11 @@ let browser: Browser
 
 BeforeAll({ timeout: 120_000 }, async () => {
     await startServers()
-    browser = await chromium.launch({ headless: process.env.HEADED !== 'true' })
+    // HEADED=true shows the browser; SLOWMO=<ms> delays every Playwright action (see `npm run e2e:headed`)
+    browser = await chromium.launch({
+        headless: process.env.HEADED !== 'true',
+        slowMo: Number(process.env.SLOWMO ?? 0),
+    })
 })
 
 AfterAll(async () => {
