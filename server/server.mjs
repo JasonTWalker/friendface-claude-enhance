@@ -18,7 +18,7 @@ import { NormalizedAdapter } from 'json-server/lib/adapters/normalized-adapter.j
 import { randomId } from 'json-server/lib/random-id.js'
 
 const PORT = Number(process.env.PORT ?? 3000)
-const DB_FILE = fileURLToPath(new URL('../db.json', import.meta.url))
+const DB_FILE = process.env.DB_FILE ?? fileURLToPath(new URL('../db.json', import.meta.url))
 // Dev-only fallback so saved logins survive a server restart. Set TOKEN_SECRET for anything shared.
 const TOKEN_SECRET = process.env.TOKEN_SECRET ?? 'friendface-dev-secret-change-me'
 const TOKEN_TTL_SECONDS = 60 * 60 * 24 * 7
