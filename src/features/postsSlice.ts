@@ -25,6 +25,7 @@ export const postsSlice = createSlice({
             let index = state.value.findIndex(post => post.id==action.payload)
             if(index === -1){
                 console.log("In deletePost reducer, no post found with post id of: " + action.payload)
+                return // splice(-1, 1) would otherwise remove the LAST post
             }
             state.value.splice(index, 1)
         },
@@ -38,6 +39,7 @@ export const postsSlice = createSlice({
             let index = state.value.findIndex(post => post.id===action.payload.postId)
             if(index === -1) {
                 console.log("In updateLikesOnPostById reducer, no post found with id of: " + action.payload.postId)
+                return
             }
             state.value[index].likes = action.payload.newPostLikes;
         }

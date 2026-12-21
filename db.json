@@ -5,35 +5,14 @@
       "author": "First Dummy Post",
       "content": "Testing launch of new json database.",
       "date": "Wed Oct 07 2026 09:10:07 GMT+0100 (British Summer Time)",
-      "likes": 5
-    },
+      "likes": 20
+    }
+  ],
+  "users": [
     {
-      "id": "2",
-      "author": "Second Dummy Post",
-      "content": "Testing launch of new json database.",
-      "date": "Wed Oct 07 2026 10:10:07 GMT+0100 (British Summer Time)",
-      "likes": 0
-    },
-    {
-      "id": "pk8mAzxQN-8",
-      "author": "Dummy",
-      "content": "Hello !",
-      "date": "2026-10-04T00:00:00.000Z",
-      "likes": 1
-    },
-    {
-      "id": "2d6U2ooq4q8",
-      "author": "Dummy",
-      "content": "Hello !",
-      "date": "2026-10-04T00:00:00.000Z",
-      "likes": 1
-    },
-    {
-      "id": "fZQO1_DFr5g",
-      "author": "Dummy",
-      "content": "Hello !",
-      "date": "2026-10-04T00:00:00.000Z",
-      "likes": 1
+      "id": "8MAwaZkqijk",
+      "username": "jason",
+      "passwordHash": "2f5fe8948d4dc19a1cbe67414035736a:d7cc7522a26466f55323877aceaf9f40704ab13f761f0a98fe6efefb0f6ee89c05f2854df0efbb14433ee88bcba2d75c5715f8f0f997cffd3ddf791f6a57f532"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"

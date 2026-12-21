@@ -26,3 +26,4 @@ dist-ssr
 # e2e output
 e2e-reports
 test-results
+coverage
